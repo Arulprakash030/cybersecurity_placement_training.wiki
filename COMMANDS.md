@@ -11,3 +11,13 @@ ps **(process status)**
 **uses:**
 
      It will check percentage of cpu usage
+**MEM%**
+
+**uses**
+    It will check the memory percentage.
+
+**locate**
+     It will used to find the file location.
+
+**find**
+     used to find the file
