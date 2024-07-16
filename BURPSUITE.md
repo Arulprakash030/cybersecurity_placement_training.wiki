@@ -5,8 +5,6 @@ USAGE:
 
 Steps:
 * Open Burpsuite
-
-
 ![burp(1)](https://github.com/user-attachments/assets/a32989da-f0df-4e97-9eef-3c71caa473f3)
 
 * Setup proxy
@@ -32,17 +30,14 @@ Steps:
 ![burp(9)](https://github.com/user-attachments/assets/b6c5ac53-ddc2-4e9e-8478-e789dbf36092)
 
 * copy the xss payloads
-
 ![burp(10)](https://github.com/user-attachments/assets/253b6c7d-fc3e-4e1b-9f41-d2ef2f9bab2d)
 
 
 * After paste to the payloads in Intruder
-
 ![burp(11)](https://github.com/user-attachments/assets/4d387824-dfa1-4b34-8fae-385f9bd9098d)
 
 
 * Start the attack
-
 ![burp(12)](https://github.com/user-attachments/assets/b637f49f-34e9-4396-be88-de8df1ccedce)
 
 
