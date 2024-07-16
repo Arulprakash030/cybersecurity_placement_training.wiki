@@ -29,3 +29,20 @@ ps **(process status)**
 **uses**
 
      used to find the file
+
+**cat**
+
+**uses**
+
+used to view the text also used for insect text
+
+**SYNTAX**
+1. view-command
+
+cat filename.txt 
+
+2. Insect-command
+
+cat >> filname.txt hello
+
+
