@@ -1,3 +1,5 @@
+25/07/2024
+Thursday
 * First we need to drag the pc switch and router
 * After connect the cable 
 ![Screenshot 2024-07-25 095905](https://github.com/user-attachments/assets/5510e2d5-2a12-4466-bd9a-f015fc5d0c5c)
